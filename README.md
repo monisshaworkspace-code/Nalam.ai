@@ -129,7 +129,7 @@ docker-compose down
 
 ---
 
-## Quick Start
+## QuickStart
 
 ```bash
 # 1. Clone the repo
